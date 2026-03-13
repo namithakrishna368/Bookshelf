@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-jakarta bg-[#0a0a0a] text-white;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    @apply bg-black/60 backdrop-blur-2xl border-b border-violet-900/30;
+  }
+
+  .glass-card {
+    @apply bg-[#171717] border border-white/5 shadow-lg hover:border-violet-500/50 hover:shadow-violet-500/10 transition-all duration-500;
+  }
+
+  .btn-primary {
+    @apply bg-violet-600 text-white px-6 py-2.5 rounded-xl font-bold uppercase tracking-wider hover:bg-violet-500 hover:shadow-violet-glow active:scale-95 transition-all duration-300;
+  }
+
+  .btn-secondary {
+    @apply bg-zinc-800 text-zinc-300 px-6 py-2.5 rounded-xl font-bold uppercase tracking-wider hover:bg-zinc-700 hover:text-white active:scale-95 transition-all duration-300;
+  }
+
+  .bold-badge {
+    @apply bg-teal-500/10 text-teal-400 px-3 py-1 rounded-lg text-xs font-black uppercase tracking-[0.2em] border border-teal-500/20;
+  }
+}
